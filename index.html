@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مؤسسة د. أبو ذر الكودة التعليمية</title>
+<meta name="description" content="مؤسسة د. أبو ذر الكودة: رياض أطفال، ابتدائي، متوسط، ثانوي، وجامعي.">
+<link rel="icon" href="logo.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#2B2A8C',deep:'#1B1A63',mist:'#ECECF8',sky:'#C9CAEE',line:'#DCDCF0'},fontFamily:{cairo:['Cairo','sans-serif']}}}}
+</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'Cairo',sans-serif;color:#1B1A63;background:#fff}
+.hero-bg{background:radial-gradient(circle at 85% 10%,#ECECF8 0,transparent 55%),#fff}
+.ring{border:2px solid #2B2A8C;border-radius:9999px}
+.card{background:#fff;border:1px solid #DCDCF0;border-radius:18px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px -12px rgba(43,42,140,.35)}
+.pattern{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 18px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+a:focus-visible,button:focus-visible{outline:3px solid #8E90E0;outline-offset:2px}
+</style>
+</head>
+<body>
+
+<!-- الشريط العلوي + القائمة -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-line">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+    <a href="#home" class="flex items-center gap-3">
+      <img src="logo.png" alt="شعار المؤسسة" class="w-11 h-11 object-contain">
+      <span class="leading-tight">
+        <span class="block font-black text-ink text-base sm:text-lg">مؤسسة د. أبو ذر الكودة</span>
+        <span class="block text-xs text-ink/70">من الروضة حتى الجامعة</span>
+      </span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold">
+      <a href="#home" class="hover:text-ink/60">الرئيسية</a>
+      <a href="#stages" class="hover:text-ink/60">المراحل الدراسية</a>
+      <a href="#why" class="hover:text-ink/60">لماذا نحن</a>
+      <a href="#news" class="hover:text-ink/60">الأنشطة والأخبار</a>
+      <a href="#contact" class="hover:text-ink/60">اتصل بنا</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:+249114914689" dir="ltr" class="hidden md:block text-sm font-semibold text-ink">+249 11 491 4689</a>
+      <a href="#contact" class="bg-ink hover:bg-deep text-white text-sm font-bold px-4 py-2 rounded-full">سجّل الآن</a>
+      <button id="menuBtn" class="lg:hidden p-2 rounded-lg border border-line" aria-label="القائمة" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2B2A8C" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="hidden lg:hidden border-t border-line bg-white px-4 py-3 text-sm font-semibold grid gap-1">
+    <a href="#home" class="py-2">الرئيسية</a>
+    <a href="#stages" class="py-2">المراحل الدراسية</a>
+    <a href="#why" class="py-2">لماذا نحن</a>
+    <a href="#news" class="py-2">الأنشطة والأخبار</a>
+    <a href="#contact" class="py-2">اتصل بنا</a>
+  </nav>
+</header>
+
+<!-- البانر الرئيسي -->
+<section id="home" class="hero-bg">
+  <div class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block bg-mist text-ink text-sm font-semibold px-4 py-1.5 rounded-full border border-sky">القبول والتسجيل مفتوح للعام الدراسي الجديد</span>
+      <h1 class="mt-5 text-4xl md:text-5xl font-black leading-tight text-ink">نُعدّ جيل المستقبل<br>بالعلم والإبداع</h1>
+      <p class="mt-5 text-lg text-deep/80 max-w-md leading-8">بيئة تعليمية ملهمة تجمع كل المراحل في مكان واحد، لبناء جيل متفوق ومبدع بقيادة د. أبو ذر الكودة.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#contact" class="bg-ink hover:bg-deep text-white font-bold px-6 py-3 rounded-full">التسجيل والقبول</a>
+        <a href="#stages" class="border-2 border-ink text-ink font-bold px-6 py-3 rounded-full hover:bg-mist">استكشف المراحل</a>
+      </div>
+      <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-ink/80">
+        <li>• خمس مراحل في مؤسسة واحدة</li>
+        <li>• كادر تعليمي متميز</li>
+        <li>• مختبرات حديثة</li>
+      </ul>
+    </div>
+    <div class="relative flex justify-center">
+      <div class="absolute inset-6 rounded-full bg-mist"></div>
+      <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-full bg-white ring p-5 shadow-xl flex items-center justify-center">
+        <img src="logo.png" alt="شعار مؤسسة د. أبو ذر الكودة" class="w-full h-full object-contain">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- المراحل الدراسية -->
+<section id="stages" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-ink text-center">المراحل الدراسية</h2>
+    <p class="text-center text-deep/70 mt-2">رحلة تعليمية متكاملة تبدأ من الطفولة المبكرة حتى الجامعة</p>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div class="card overflow-hidden"><div class="h-2 bg-sky"></div><div class="p-5 text-center"><div class="mx-auto w-14 h-14 rounded-full bg-mist flex items-center justify-center text-2xl">🧸</div><h3 class="mt-3 font-bold text-ink">رياض الأطفال</h3><p class="mt-2 text-sm text-deep/70 leading-6">تنمية مهارات الطفل بالاستكشاف واللعب في بيئة آمنة.</p></div></div>
+      <div class="card overflow-hidden"><div class="h-2 bg-[#8E90E0]"></div><div class="p-5 text-center"><div class="mx-auto w-14 h-14 rounded-full bg-mist flex items-center justify-center text-2xl">📖</div><h3 class="mt-3 font-bold text-ink">المرحلة الابتدائية</h3><p class="mt-2 text-sm text-deep/70 leading-6">تأسيس أكاديمي متين في العلوم واللغات والقيم.</p></div></div>
+      <div class="card overflow-hidden"><div class="h-2 bg-[#5C5EBD]"></div><div class="p-5 text-center"><div class="mx-auto w-14 h-14 rounded-full bg-mist flex items-center justify-center text-2xl">🔬</div><h3 class="mt-3 font-bold text-ink">المرحلة المتوسطة</h3><p class="mt-2 text-sm text-deep/70 leading-6">تطوير التفكير النقدي وبناء الشخصية والمهارات.</p></div></div>
+      <div class="card overflow-hidden"><div class="h-2 bg-ink"></div><div class="p-5 text-center"><div class="mx-auto w-14 h-14 rounded-full bg-mist flex items-center justify-center text-2xl">🎓</div><h3 class="mt-3 font-bold text-ink">المرحلة الثانوية</h3><p class="mt-2 text-sm text-deep/70 leading-6">تأهيل أكاديمي للتفوق والالتحاق بالجامعة.</p></div></div>
+      <div class="card overflow-hidden sm:col-span-2 lg:col-span-1"><div class="h-2 bg-deep"></div><div class="p-5 text-center"><div class="mx-auto w-14 h-14 rounded-full bg-mist flex items-center justify-center text-2xl">🏛️</div><h3 class="mt-3 font-bold text-ink">المرحلة الجامعية</h3><p class="mt-2 text-sm text-deep/70 leading-6">تعليم جامعي يربط المعرفة بسوق العمل.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- لماذا مدرستنا -->
+<section id="why" class="py-16 bg-mist">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-ink text-center">لماذا مؤسستنا؟</h2>
+    <p class="text-center text-deep/70 mt-2">مزايا تجعلنا الخيار الأول لأولياء الأمور والطلاب</p>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card p-6"><div class="text-3xl">🛡️</div><h3 class="mt-3 font-bold text-ink">بيئة آمنة ورعاية متكاملة</h3><p class="mt-2 text-sm text-deep/70 leading-6">رعاية نفسية وتربوية تحفظ الطالب وتدعمه.</p></div>
+      <div class="card p-6"><div class="text-3xl">👩‍🏫</div><h3 class="mt-3 font-bold text-ink">كادر تعليمي متميز</h3><p class="mt-2 text-sm text-deep/70 leading-6">معلمون ومربّون ذوو خبرة وكفاءة عالية.</p></div>
+      <div class="card p-6"><div class="text-3xl">💻</div><h3 class="mt-3 font-bold text-ink">تعليم تقني متكامل</h3><p class="mt-2 text-sm text-deep/70 leading-6">دمج التكنولوجيا الحديثة في التعلم والتفاعل.</p></div>
+      <div class="card p-6"><div class="text-3xl">💬</div><h3 class="mt-3 font-bold text-ink">شراكة وتواصل مستمر</h3><p class="mt-2 text-sm text-deep/70 leading-6">تواصل دائم مع أولياء الأمور عبر الواتساب.</p></div>
+      <div class="card p-6"><div class="text-3xl">⚽</div><h3 class="mt-3 font-bold text-ink">أنشطة إبداعية ورياضية</h3><p class="mt-2 text-sm text-deep/70 leading-6">برامج رياضية وفنية ومسابقات تنمّي المواهب.</p></div>
+      <div class="card p-6"><div class="text-3xl">🌍</div><h3 class="mt-3 font-bold text-ink">مناهج معتمدة</h3><p class="mt-2 text-sm text-deep/70 leading-6">مناهج حديثة تفتح آفاق المستقبل أمام الطالب.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section class="bg-ink pattern text-white py-14">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div><div class="text-4xl font-black">5</div><div class="mt-1 font-bold">مراحل دراسية</div><div class="text-sm text-white/70">من الروضة إلى الجامعة</div></div>
+    <div><div class="text-4xl font-black">1000+</div><div class="mt-1 font-bold">طالب وطالبة</div><div class="text-sm text-white/70">بيئة تعليمية حيوية</div></div>
+    <div><div class="text-4xl font-black">80+</div><div class="mt-1 font-bold">معلم ومعلمة</div><div class="text-sm text-white/70">من ذوي الخبرة</div></div>
+    <div><div class="text-4xl font-black">95%</div><div class="mt-1 font-bold">نسبة النجاح</div><div class="text-sm text-white/70">تفوق أكاديمي مستمر</div></div>
+  </div>
+</section>
+
+<!-- الأخبار والأنشطة -->
+<section id="news" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-ink text-center">أخبار وأنشطة المؤسسة</h2>
+    <p class="text-center text-deep/70 mt-2">تابعوا آخر فعاليات وإنجازات مجتمعنا التعليمي</p>
+    <div class="mt-10 grid md:grid-cols-3 gap-5">
+      <article class="card overflow-hidden"><div class="h-36 bg-ink pattern flex items-center justify-center text-5xl">🔬</div><div class="p-5"><span class="text-xs font-bold bg-mist text-ink px-3 py-1 rounded-full">فعاليات</span><h3 class="mt-3 font-bold text-ink leading-7">معرض العلوم السنوي واستعراض ابتكارات الطلاب</h3><p class="mt-2 text-xs text-deep/60">اكتب التاريخ هنا</p></div></article>
+      <article class="card overflow-hidden"><div class="h-36 bg-[#5C5EBD] pattern flex items-center justify-center text-5xl">🏃</div><div class="p-5"><span class="text-xs font-bold bg-mist text-ink px-3 py-1 rounded-full">أنشطة رياضية</span><h3 class="mt-3 font-bold text-ink leading-7">انطلاق اليوم الرياضي السنوي بمشاركة كافة المراحل</h3><p class="mt-2 text-xs text-deep/60">اكتب التاريخ هنا</p></div></article>
+      <article class="card overflow-hidden"><div class="h-36 bg-deep pattern flex items-center justify-center text-5xl">🏆</div><div class="p-5"><span class="text-xs font-bold bg-mist text-ink px-3 py-1 rounded-full">إنجازات</span><h3 class="mt-3 font-bold text-ink leading-7">تكريم الطلاب المتفوقين في حفل نهاية العام</h3><p class="mt-2 text-xs text-deep/60">اكتب التاريخ هنا</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- التواصل والتسجيل -->
+<section id="contact" class="py-16 bg-mist">
+  <div class="max-w-3xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-ink text-center">التسجيل والتواصل</h2>
+    <p class="text-center text-deep/70 mt-2">أرسل بياناتك وسنرد عليك عبر الواتساب</p>
+    <form id="regForm" class="card mt-8 p-6 grid gap-4">
+      <input id="fName" required placeholder="اسم الطالب" class="border border-line rounded-xl px-4 py-3 focus:outline-none focus:border-ink">
+      <select id="fStage" class="border border-line rounded-xl px-4 py-3 bg-white focus:outline-none focus:border-ink">
+        <option>رياض الأطفال</option><option>الابتدائي</option><option>المتوسط</option><option>الثانوي</option><option>الجامعي</option>
+      </select>
+      <input id="fPhone" type="tel" placeholder="رقم هاتف ولي الأمر" class="border border-line rounded-xl px-4 py-3 focus:outline-none focus:border-ink">
+      <button type="submit" class="bg-ink hover:bg-deep text-white font-bold py-3 rounded-full">أرسل طلب التسجيل عبر واتساب</button>
+    </form>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer class="bg-deep text-white">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-4 gap-8 text-sm">
+    <div class="md:col-span-1">
+      <div class="flex items-center gap-3"><img src="logo.png" alt="شعار المؤسسة" class="w-12 h-12 object-contain bg-white rounded-full p-1"><span class="font-black text-base">مؤسسة د. أبو ذر الكودة</span></div>
+      <p class="mt-3 text-white/70 leading-7">شريككم في بناء مستقبل أبنائكم.</p>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3">روابط سريعة</h4>
+      <ul class="grid gap-2 text-white/75"><li><a href="#stages">المراحل الدراسية</a></li><li><a href="#why">لماذا نحن</a></li><li><a href="#news">الأنشطة والأخبار</a></li><li><a href="#contact">التسجيل</a></li></ul>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3">اتصل بنا</h4>
+      <ul class="grid gap-2 text-white/75">
+        <li><a href="tel:+249114914689" dir="ltr" class="inline-block">+249 11 491 4689</a></li>
+        <li><a href="https://wa.me/249114914689" target="_blank" rel="noopener">واتساب</a></li>
+        <li><a href="mailto:Sudani0114914689@gmail.com" class="break-all">Sudani0114914689@gmail.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3">موقعنا على الخريطة</h4>
+      <!-- لإظهار خريطة حقيقية: Google Maps > مشاركة > تضمين خريطة، ثم ضع كود iframe مكان هذا الصندوق -->
+      <div class="h-28 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-white/70">📍 أضف رابط الخريطة هنا</div>
+    </div>
+  </div>
+  <div class="border-t border-white/15 text-center text-xs text-white/60 py-4">© جميع الحقوق محفوظة — مؤسسة د. أبو ذر الكودة</div>
+</footer>
+
+<script>
+const btn=document.getElementById('menuBtn'),nav=document.getElementById('mobileNav');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('hidden');btn.setAttribute('aria-expanded',String(!o))});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.add('hidden')));
+document.getElementById('regForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const t=`السلام عليكم، أرغب بالتسجيل.%0Aاسم الطالب: ${encodeURIComponent(fName.value)}%0Aالمرحلة: ${encodeURIComponent(fStage.value)}%0Aالهاتف: ${encodeURIComponent(fPhone.value)}`;
+  window.open('https://wa.me/249114914689?text='+t,'_blank');
+});
+</script>
+</body>
+</html>
